@@ -1,0 +1,6 @@
+.astro/
+.logs/
+__pycache__/
+*.pyc
+.env
+dags/hello_world.py
